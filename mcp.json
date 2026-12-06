@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "modelgate": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "modelgate-mcp"],
+      "env": {
+        "MODELGATE_KEY": "${MODELGATE_KEY}"
+      }
+    }
+  }
+}
