@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "modelgate",
+  "version": "0.1.0",
+  "description": "ModelGate for AI agents: an MCP server that runs LLM inference through the ModelGate gateway and reads models, usage, cost and request records, plus a skill for calling the gateway directly.",
+  "author": {
+    "name": "ModelGate",
+    "email": "support@modelgatehq.com",
+    "url": "https://modelgatehq.com"
+  },
+  "homepage": "https://modelgatehq.com",
+  "repository": "https://github.com/razdgann/modelgate-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "modelgate", "llm", "llm-gateway", "observability", "cost"]
+}

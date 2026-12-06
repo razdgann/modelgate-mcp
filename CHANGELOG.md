@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- `package.json` `homepage` now points at https://modelgatehq.com.
+- Repository-only agent discovery files (not shipped in the npm tarball): `AGENTS.md`, an Agent
+  Plugins manifest (`plugin.json`, `mcp.json`) and the `modelgate-gateway` skill in
+  `skills/modelgate-gateway/SKILL.md`.
+
 ## 0.1.0 — 2026-09-28
 
 Initial release.
