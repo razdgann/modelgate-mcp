@@ -77,7 +77,7 @@
   "dependencies": {
     "@modelcontextprotocol/node": "^2.1.0",
     "@modelcontextprotocol/server": "^2.1.0",
-    "hono": "^4.13.9",
+    "hono": "^5.0.0",
     "zod": "^4.2.0"
   },
   "devDependencies": {
